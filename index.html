@@ -1,46 +1,42 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <title>CALCULATOR</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div class="calculator">
-            <input type="text" placeholder="0" id="inputbox">
-            <div>
-                <button class="operator">AC</button>
-                <button class="operator">DEL</button>
-                <button class="operator">%</button>
-                <button class="operator">/</button>
-            </div>
-            <div>
-                <button>7</button>
-                <button>8</button>
-                <button>9</button>
-                <button class="operator">*</button>
-            </div>
-            <div>
-                <button>4</button>
-                <button>5</button>
-                <button>6</button>
-                <button class="operator">-</button>
-            </div>
-            <div>
-                <button>1</button>
-                <button>2</button>
-                <button>3</button>
-                <button class="operator">+</button>
-            </div>
-            <div>
-                <button>00</button>
-                <button>0</button>
-                <button class="operator">.</button>
-                <button class="equalBtn">=</button>
-            </div>
-        </div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <input type="text" placeholder="0" id="inputbox" aria-label="Calculator display" readonly>
 
-        <script src="script.js"></script>
-    </body>
+    <div class="keypad">
+      <button type="button" class="operator" aria-label="Clear all">AC</button>
+      <button type="button" class="operator" aria-label="Delete last entry">DEL</button>
+      <button type="button" class="operator" aria-label="Percent">%</button>
+      <button type="button" class="operator" aria-label="Divide">/</button>
+
+      <button type="button">7</button>
+      <button type="button">8</button>
+      <button type="button">9</button>
+      <button type="button" class="operator" aria-label="Multiply">*</button>
+
+      <button type="button">4</button>
+      <button type="button">5</button>
+      <button type="button">6</button>
+      <button type="button" class="operator" aria-label="Subtract">-</button>
+
+      <button type="button">1</button>
+      <button type="button">2</button>
+      <button type="button">3</button>
+      <button type="button" class="operator" aria-label="Add">+</button>
+
+      <button type="button">00</button>
+      <button type="button">0</button>
+      <button type="button" class="operator" aria-label="Decimal point">.</button>
+      <button type="button" class="equalBtn" aria-label="Equals">=</button>
+    </div>
+  </main>
+</body>
 </html>
-
